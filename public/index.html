@@ -15,6 +15,18 @@
       user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
     -->
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js"></script>
+
+<vapi-widget
+  public-key="28a89498-5c22-47fa-999c-785d2ba97449"
+  assistant-id="d51830db-1289-46f7-b445-24de8563d9f4"
+  mode="chat"
+  position="bottom-right"
+  theme="light"
+  title="AI Software Developer"
+  chat-placeholder="Ask me anything..."
+></vapi-widget>
+
     <!--
       Notice the use of %PUBLIC_URL% in the tags above.
       It will be replaced with the URL of the `public` folder during the build.
